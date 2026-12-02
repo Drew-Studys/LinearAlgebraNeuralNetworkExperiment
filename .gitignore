@@ -1,0 +1,13 @@
+# Python environment
+.venv/
+__pycache__/
+*.pyc
+
+# Backup files
+*.save
+
+# Sensitive files
+.env
+.env.*
+*.pem
+*.key
