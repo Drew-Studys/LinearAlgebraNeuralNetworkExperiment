@@ -141,8 +141,8 @@ further experimentation and analysis are planned.
 - [x] Food consumption percentage
 - [x] Iteration tracking
 - [x] Initial 100-generation experiments
-- [ ] Controlled experiments
-- [ ] Experimental analysis and graphs
+- [X] Controlled experiments
+- [X] Experimental analysis and graphs
 - [ ] Python and Godot integration
 - [ ] Visual representation of creatures
 - [ ] Visual representation of food
