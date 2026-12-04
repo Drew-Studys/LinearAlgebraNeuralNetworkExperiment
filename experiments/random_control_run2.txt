@@ -1,0 +1,700 @@
+Generation:  1
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  3
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  2
+The Population Ate:  13
+The Average Fitness:  1.3
+Maxium Fitness:  4
+Food Consumption:  86.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  3
+The Population Ate:  6
+The Average Fitness:  0.6
+Maxium Fitness:  2
+Food Consumption:  40.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  4
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  3
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  5
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  2
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  6
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  2
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  7
+The Population Ate:  7
+The Average Fitness:  0.7
+Maxium Fitness:  1
+Food Consumption:  46.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  8
+The Population Ate:  13
+The Average Fitness:  1.3
+Maxium Fitness:  2
+Food Consumption:  86.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  9
+The Population Ate:  13
+The Average Fitness:  1.3
+Maxium Fitness:  4
+Food Consumption:  86.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  10
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  2
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  11
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  3
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  12
+The Population Ate:  6
+The Average Fitness:  0.6
+Maxium Fitness:  1
+Food Consumption:  40.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  13
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  14
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  2
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  15
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  2
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  16
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  2
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  17
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  5
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  18
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  19
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  4
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  20
+The Population Ate:  7
+The Average Fitness:  0.7
+Maxium Fitness:  3
+Food Consumption:  46.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  21
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  3
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  22
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  4
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  23
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  24
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  3
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  25
+The Population Ate:  13
+The Average Fitness:  1.3
+Maxium Fitness:  4
+Food Consumption:  86.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  26
+The Population Ate:  7
+The Average Fitness:  0.7
+Maxium Fitness:  3
+Food Consumption:  46.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  27
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  28
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  3
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  29
+The Population Ate:  15
+The Average Fitness:  1.5
+Maxium Fitness:  5
+Food Consumption:  100.0 %
+Iteration Tally:  57
+------------------------------
+Generation:  30
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  31
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  3
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  32
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  2
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  33
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  3
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  34
+The Population Ate:  14
+The Average Fitness:  1.4
+Maxium Fitness:  5
+Food Consumption:  93.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  35
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  3
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  36
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  3
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  37
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  38
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  39
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  3
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  40
+The Population Ate:  6
+The Average Fitness:  0.6
+Maxium Fitness:  2
+Food Consumption:  40.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  41
+The Population Ate:  15
+The Average Fitness:  1.5
+Maxium Fitness:  3
+Food Consumption:  100.0 %
+Iteration Tally:  49
+------------------------------
+Generation:  42
+The Population Ate:  7
+The Average Fitness:  0.7
+Maxium Fitness:  2
+Food Consumption:  46.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  43
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  4
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  44
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  3
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  45
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  46
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  2
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  47
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  2
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  48
+The Population Ate:  15
+The Average Fitness:  1.5
+Maxium Fitness:  6
+Food Consumption:  100.0 %
+Iteration Tally:  85
+------------------------------
+Generation:  49
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  50
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  2
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  51
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  3
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  52
+The Population Ate:  13
+The Average Fitness:  1.3
+Maxium Fitness:  5
+Food Consumption:  86.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  53
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  5
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  54
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  4
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  55
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  2
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  56
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  5
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  57
+The Population Ate:  7
+The Average Fitness:  0.7
+Maxium Fitness:  4
+Food Consumption:  46.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  58
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  59
+The Population Ate:  14
+The Average Fitness:  1.4
+Maxium Fitness:  4
+Food Consumption:  93.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  60
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  2
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  61
+The Population Ate:  13
+The Average Fitness:  1.3
+Maxium Fitness:  4
+Food Consumption:  86.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  62
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  4
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  63
+The Population Ate:  7
+The Average Fitness:  0.7
+Maxium Fitness:  3
+Food Consumption:  46.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  64
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  2
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  65
+The Population Ate:  7
+The Average Fitness:  0.7
+Maxium Fitness:  2
+Food Consumption:  46.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  66
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  2
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  67
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  2
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  68
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  2
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  69
+The Population Ate:  7
+The Average Fitness:  0.7
+Maxium Fitness:  2
+Food Consumption:  46.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  70
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  4
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  71
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  3
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  72
+The Population Ate:  14
+The Average Fitness:  1.4
+Maxium Fitness:  6
+Food Consumption:  93.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  73
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  2
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  74
+The Population Ate:  13
+The Average Fitness:  1.3
+Maxium Fitness:  5
+Food Consumption:  86.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  75
+The Population Ate:  7
+The Average Fitness:  0.7
+Maxium Fitness:  2
+Food Consumption:  46.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  76
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  4
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  77
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  78
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  2
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  79
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  3
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  80
+The Population Ate:  13
+The Average Fitness:  1.3
+Maxium Fitness:  5
+Food Consumption:  86.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  81
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  2
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  82
+The Population Ate:  15
+The Average Fitness:  1.5
+Maxium Fitness:  4
+Food Consumption:  100.0 %
+Iteration Tally:  26
+------------------------------
+Generation:  83
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  84
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  3
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  85
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  3
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  86
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  3
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  87
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  2
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  88
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  2
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  89
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  90
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  3
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  91
+The Population Ate:  12
+The Average Fitness:  1.2
+Maxium Fitness:  3
+Food Consumption:  80.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  92
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  93
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  3
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  94
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  3
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  95
+The Population Ate:  8
+The Average Fitness:  0.8
+Maxium Fitness:  3
+Food Consumption:  53.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  96
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  97
+The Population Ate:  11
+The Average Fitness:  1.1
+Maxium Fitness:  3
+Food Consumption:  73.33 %
+Iteration Tally:  100
+------------------------------
+Generation:  98
+The Population Ate:  9
+The Average Fitness:  0.9
+Maxium Fitness:  2
+Food Consumption:  60.0 %
+Iteration Tally:  100
+------------------------------
+Generation:  99
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  4
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
+Generation:  100
+The Population Ate:  10
+The Average Fitness:  1.0
+Maxium Fitness:  3
+Food Consumption:  66.67 %
+Iteration Tally:  100
+------------------------------
